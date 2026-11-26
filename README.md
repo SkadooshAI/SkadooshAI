@@ -4,6 +4,6 @@
 
 I build apps and AI agents every day, mostly with Claude Code, and show exactly how.
 
-- 📋 **[Free prompt library](https://github.com/tarikscalper/prompts)**: the exact prompts behind my builds
+- 📋 **[Free prompt library](https://github.com/SkadooshAI/prompts)**: the exact prompts behind my builds
 - 🌐 **[skadoosh.fluentagent.io](https://skadoosh.fluentagent.io)**
 - 𝕏 **[@SkadooshGG](https://x.com/SkadooshGG)**: daily AI builds, tests and breakdowns
